@@ -1,0 +1,58 @@
+[
+ {
+  "key": "i",
+  "num": 1,
+  "title": "I BОB. ELEKTR VA INSON TANASI. XAVFNI ANIQLAŞ VA XAVFNI BAHOLAŞ",
+  "url": "https://x1819197-web.github.io/ekth-kitob-qr/chapters/bob-i.pdf",
+  "qr": "qr/bob-i.png"
+ },
+ {
+  "key": "ii",
+  "num": 2,
+  "title": "II BОB. YERGA ULAŞ. MEHNAT XAVFSIZLIGINING ASOSIY TAMOYILLARI",
+  "url": "https://x1819197-web.github.io/ekth-kitob-qr/chapters/bob-ii.pdf",
+  "qr": "qr/bob-ii.png"
+ },
+ {
+  "key": "iii",
+  "num": 3,
+  "title": "III BОB. XAVFLI HUDUD. XAVFSIZ AMALIYOTLAR. ELEKTR QURILMALARINI ÖRNATIŞ QOIDALARINING UMUMIY QOIDALARI",
+  "url": "https://x1819197-web.github.io/ekth-kitob-qr/chapters/bob-iii.pdf",
+  "qr": "qr/bob-iii.png"
+ },
+ {
+  "key": "iv",
+  "num": 4,
+  "title": "IV BОB. ELEKTR UZATIŞ LINIYASI XAVFSIZLIGI. ELEKTR QURILMALARINI IŞLATIŞDA IŞLAŞ UÇUN XAVFSIZLIK ÇORALARI",
+  "url": "https://x1819197-web.github.io/ekth-kitob-qr/chapters/bob-iv.pdf",
+  "qr": "qr/bob-iv.png"
+ },
+ {
+  "key": "v",
+  "num": 5,
+  "title": "V BОB. ORTIQÇA KUÇLANIŞLARDAN HIMOYALANIŞ, ÖTA PAST KUÇLANIŞ VA QOLDIQ KUÇLANIŞDAN HIMOYA",
+  "url": "https://x1819197-web.github.io/ekth-kitob-qr/chapters/bob-v.pdf",
+  "qr": "qr/bob-v.png"
+ },
+ {
+  "key": "vi",
+  "num": 6,
+  "title": "VI BОB. ELEKTR XAVFSIZLIGI",
+  "url": "https://x1819197-web.github.io/ekth-kitob-qr/chapters/bob-vi.pdf",
+  "qr": "qr/bob-vi.png"
+ },
+ {
+  "key": "vii",
+  "num": 7,
+  "title": "VII BОB. MEHNAT XAVFSIZLIGINI BOŞQARIŞ TIZIMINING IQTISODIY MEXANIZMI VA MOLIYAVIY TA‘MINOTI",
+  "url": "https://x1819197-web.github.io/ekth-kitob-qr/chapters/bob-vii.pdf",
+  "qr": "qr/bob-vii.png"
+ },
+ {
+  "key": "viii",
+  "num": 8,
+  "title": "VIII BОB. IŞLAB ÇIQARIŞDAGI JAROHATLANIŞLAR VA KASB KASALLIKLARI HAMDA BAXTSIZ HODISALARNI TEKŞIRIŞ VA HISOBGA OLIŞ TARTIBI",
+  "url": "https://x1819197-web.github.io/ekth-kitob-qr/chapters/bob-viii.pdf",
+  "qr": "qr/bob-viii.png"
+ }
+]
